@@ -1,0 +1,14 @@
+[project]
+name = "dynamic-requires-python-tool"
+version = "0.1.0"
+dynamic = ["requires-python"]
+dependencies = []
+
+[project.scripts]
+dynamic-requires-python-tool = "dynamic_requires_python_tool:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.metadata.hooks.custom]
